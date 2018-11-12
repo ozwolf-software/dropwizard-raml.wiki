@@ -1,5 +1,3 @@
-# DropWizard RAML
-
 The DropWizard RAML library is designed to provide a toolbox of libraries that can be used to help generate and view RAML specifications for your DropWizard library.
 
 These libraries are designed to allow documentation of your service via the use of JAX-RS, Jackson and custom annotations which will then be used to generate a RAML specification from source code.
