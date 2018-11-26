@@ -177,6 +177,8 @@ When this annotation is attached to the class, the generation process will use i
 
 The value of this schema can either reference a documentation file on the classpath or a raw value.
 
+If pointing at a response type, you can also specify that the type is returned in a collection by setting the `isCollection` property to true.
+
 ## Documenting Your Resources
 
 Resources are the bread and butter of your application.  This section onwards will look at how you will document resources using a combination of JAX-RS annotations and the RAML annotations project.
@@ -313,7 +315,5 @@ But for request classes, this can become problematic as the class' primary purpo
 An example of a documented request object can be found [here](../dropwizard-raml-test-service)
 
 #### Limitations
-
-
 
 If defining a schema for a class becomes too complicated or breaks functionality for the sake of documentation, then you can use the `@RamlSchema` annotation to point the class at a static documentation file.
