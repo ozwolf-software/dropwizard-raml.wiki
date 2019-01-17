@@ -196,7 +196,7 @@ Any resource class with a `@Path` annotation also requires a `@RamlResource` ann
 
 ### @RamlUriParameters
 
-If the `@Path` annotation on a resource class includes a URI parameter in it's template, the class will also require the `@RamlUriParameters` annotation, describing those path parameters for the resource.  The parameter takes one or more `@RamlParameter` annotations.
+If a `@Path` annotation on a resource class or for any sub-resource methods includes a URI parameter in it's template, the class will also require the `@RamlUriParameters` annotation, describing those path parameters for the resource and sub-resources.  The parameter takes one or more `@RamlParameter` annotations.
 
 ### @RamlSubResources
 
@@ -212,7 +212,6 @@ This annotation is used to describe a single sub-resource that will be found ins
 | -------- | :------: | ----------- |
 | path | yes | The `@Path` annotation matching the sub resource method(s) in the resource |
 | description | no | A meaningful description for the sub resource |
-| uriParameters | no | A collection of `@RamlParameter` definitions for any URI parameters on the sub-resource |
 
 ## Documenting A Resource Method
 
