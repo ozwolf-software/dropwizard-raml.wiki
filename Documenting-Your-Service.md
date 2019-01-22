@@ -299,7 +299,7 @@ public byte[] getMyField() {
 
 will not be seen as a `string` type (assuming the serializer does something like `new String(value)`), but rather an `array` of `items = integer` when generating the schema.
 
-Try to keep your property types aligned with the actual types of your JSON properties to ensure schema generation is accurate as possible.  
+Try to keep your property types aligned with the actual types of your JSON properties to ensure schema generation is accurate as possible.
 
 #### XML Schemas
 
