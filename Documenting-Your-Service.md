@@ -237,6 +237,10 @@ The `@RamlSecuredBy` annotation can be used to bind the resource method to one o
 
 This annotation can be used to inherit specific traits defined by the `@RamlApp.traits` property.
 
+### @RamlDeprecated
+
+This annotation will add a reserved trait of `deprecated` to the resource method.  This trait has no special features except for documentation purposes.  The API docs web view will detect this trait and place a `DEPRECATED` flag alongside methods that are flagged as such, making it easier to indicate to users what endpoints should not be developed against.
+
 ### Headers and Query Parameters
 
 There are two ways to define headers and query parameters on a resource.  They can be defined explicitly via the `@RamlHeaders`, `@RamlQueryParameters` and `@RamlFormParameters` annotations.  These annotations take one or many `@RamlParameter` definitions.
