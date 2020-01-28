@@ -1,5 +1,6 @@
 + [**Home**](Home)
 + [**What is Raml?**](What-is-Raml%3F)
 + [**Documenting Your Service**](Documenting-Your-Service)
+  + [**Included JSON Support](Included-JSON-Support)
 + [**Creating A Specification File**](Creating-A-Specification-File)
 + [**Presenting Your Service Documentation**](Presenting-Your-Service-Documentation)
