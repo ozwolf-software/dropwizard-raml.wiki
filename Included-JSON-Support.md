@@ -48,7 +48,7 @@ public class CarTypeSchemaSupplier extends JsonSchemaEnumTypeSupplier<CarType> {
 
 You can then add the following annotation to your enum property in your Jackson class:
 
-```json
+```java
 @JsonSchemaInject(jsonSuppliers = JsonSchemaEnumTypeSupplier.class)
 ```
 
